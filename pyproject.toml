@@ -1,0 +1,16 @@
+[project]
+name = "nats-agent-patterns"
+version = "0.1.0"
+description = "NATS JetStream patterns for AI agent communication"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "nats-py>=2.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
